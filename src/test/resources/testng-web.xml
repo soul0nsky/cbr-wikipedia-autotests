@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Веб-тесты сайта cbr.ru. Запуск: ./mvnw test или ./mvnw test -Pweb -->
+<suite name="Web: cbr.ru" verbose="1">
+    <listeners>
+        <listener class-name="ru.autotests.core.ScreenshotOnFailureListener"/>
+    </listeners>
+    <test name="cbr.ru UI">
+        <classes>
+            <class name="ru.autotests.tests.web.HomePageTest"/>
+            <class name="ru.autotests.tests.web.NavigationTest"/>
+            <class name="ru.autotests.tests.web.LanguageSwitchTest"/>
+            <class name="ru.autotests.tests.web.SearchTest"/>
+            <class name="ru.autotests.tests.web.CurrencyRatesTest"/>
+        </classes>
+    </test>
+</suite>
