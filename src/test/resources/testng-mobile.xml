@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Тесты Android-приложения Wikipedia. Запуск: ./mvnw test -Pmobile (нужны эмулятор и Appium Server, см. README) -->
+<suite name="Mobile: Wikipedia Android" verbose="1">
+    <listeners>
+        <listener class-name="ru.autotests.core.ScreenshotOnFailureListener"/>
+    </listeners>
+    <test name="Wikipedia Android">
+        <packages>
+            <package name="ru.autotests.tests.mobile"/>
+        </packages>
+    </test>
+</suite>
