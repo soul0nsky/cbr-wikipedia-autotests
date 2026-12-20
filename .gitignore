@@ -1,0 +1,13 @@
+# Сборка и отчёты
+target/
+
+# APK скачивается по ссылке из README и в репозиторий не кладётся (79 МБ)
+apk/*.apk
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
